@@ -1,27 +1,20 @@
 # KISH VPN source releases
 
 This repository publishes the complete corresponding-source packages for
-distributed KISH VPN builds.
+distributed KISH VPN builds. Every build has its own
+[release](https://github.com/floze-the-genius/KishVPN-Source/releases); the list
+of the builds offered now, with archive checksums, is at
+<https://kishv.top/source>.
 
-## KISH VPN 4.3.5
+Each release contains:
 
-- App version: `4.3.5`
-- Build: `202607141239`
-- Source commit: `d5991fb9c9f4e30a599090f09839f842235f7046`
-- Canonical runtime base: `bcfb100774d723a509a4d8e400e1f2bf6030d624`
-- Source archive SHA-256:
-  `31ddea71533eb3426b1dfc29308b9b43647c0e751f84fb6aa2a32cd538d1db1e`
+- the source archive (4.x: including all recorded git submodules; 5.x and
+  native Android: including the mihomo core as linked);
+- a detached SHA-256 checksum of the archive;
+- the third-party notices, and a package manifest or dependency inventory;
+- build instructions, in the release or inside the archive.
 
-The tagged release contains:
+Verify an archive with `shasum -a 256 -c <archive>.sha256`.
 
-- the complete source archive, including all recorded git submodules;
-- a detached SHA-256 checksum;
-- the CycloneDX dependency inventory;
-- comprehensive third-party notices.
-
-Exact root and submodule commits are recorded in `SOURCE_RELEASE.json` inside
-the archive. Reproducible build and provenance instructions are included in the
-source package under `docs/RELEASE_PROVENANCE_PIPELINE.md`.
-
-The source package is provided under `GPL-3.0-only` and the package-local terms
-listed in `release-compliance/THIRD_PARTY_NOTICES.txt`. No warranty is provided.
+The source packages are provided under `GPL-3.0-only` and the package-local
+terms listed in the third-party notices. No warranty is provided.
